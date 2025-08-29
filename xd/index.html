@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Tecnología</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">TechStore</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar productos...">
+            <button>🔍</button>
+        </div>
+        <nav class="nav">
+            <a href="#">Ofertas</a>
+            <a href="#">Novedades</a>
+            <a href="#">Mi cuenta</a>
+        </nav>
+    </header>
+
+    <!-- Categorías -->
+    <section class="categorias">
+        <h2>Categorías</h2>
+        <div class="categoria-grid">
+            <a href="laptops.html" class="categoria">
+                <img src="https://via.placeholder.com/200x150" alt="Laptops">
+                <span>Laptops</span>
+            </a>
+            <a href="telefonos.html" class="categoria">
+                <img src="https://via.placeholder.com/200x150" alt="Teléfonos">
+                <span>Teléfonos</span>
+            </a>
+            <a href="tablets.html" class="categoria">
+                <img src="https://via.placeholder.com/200x150" alt="Tablets">
+                <span>Tablets</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Productos destacados -->
+    <section class="productos">
+        <h2>Productos Destacados</h2>
+        <div class="producto-grid">
+            <!-- Producto 1 -->
+            <div class="producto">
+                <img src="https://via.placeholder.com/200" alt="Laptop HP">
+                <h3>Laptop HP Pavilion</h3>
+                <p>Intel i7 - 16GB RAM - 512GB SSD</p>
+                <span class="precio">$999</span>
+                <div class="botones">
+                    <a href="laptops.html" class="btn">Ver</a>
+                    <button onclick="salir()">Salir</button>
+                </div>
+            </div>
+            <!-- Producto 2 -->
+            <div class="producto">
+                <img src="https://via.placeholder.com/200" alt="iPhone 14">
+                <h3>iPhone 14 Pro</h3>
+                <p>256GB - Pantalla Super Retina</p>
+                <span class="precio">$1,199</span>
+                <div class="botones">
+                    <a href="telefonos.html" class="btn">Ver</a>
+                    <button onclick="salir()">Salir</button>
+                </div>
+            </div>
+            <!-- Producto 3 -->
+            <div class="producto">
+                <img src="https://via.placeholder.com/200" alt="iPad Pro">
+                <h3>iPad Pro 2023</h3>
+                <p>Chip M2 - 12.9 pulgadas</p>
+                <span class="precio">$1,299</span>
+                <div class="botones">
+                    <a href="tablets.html" class="btn">Ver</a>
+                    <button onclick="salir()">Salir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
